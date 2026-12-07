@@ -5,16 +5,25 @@
     <link>https://jianchen-007.github.io/JC-Daily-News-feed</link>
     <description>Jian's personal daily news briefing.</description>
     <language>en-us</language>
-    <lastBuildDate>Sun, 06 Dec 2026 14:24:35 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 07 Dec 2026 14:24:32 +0000</lastBuildDate>
     <itunes:author>JC Daily News</itunes:author>
     <itunes:summary>Jian's personal daily news briefing.</itunes:summary>
     <itunes:owner><itunes:name>JC Daily News</itunes:name><itunes:email>jian.chen.1@gmail.com</itunes:email></itunes:owner>
     <itunes:category text="News"/>
     <itunes:explicit>false</itunes:explicit>
     <item>
+      <title>JC Daily News — 2026-12-07 06:24 PST</title>
+      <description>Daily briefing for 2026-12-07. Chapters: • World News • United States • California &amp;amp; Bay Area • Financial • Sports • Tech &amp;amp; Science</description>
+      <pubDate>Mon, 07 Dec 2026 14:24:25 +0000</pubDate>
+      <guid isPermaLink="false">jc-daily-news-2026-12-07-0624</guid>
+      <enclosure url="https://jianchen-007.github.io/JC-Daily-News-feed/episodes/2026-12-07-0624.mp3" length="4103186" type="audio/mpeg"/>
+      <itunes:duration>11:22</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
+    <item>
       <title>JC Daily News — 2026-12-06 06:24 PST</title>
       <description>Daily briefing for 2026-12-06. Chapters: • World News • United States • California &amp;amp; Bay Area • Financial • Sports • Tech &amp;amp; Science</description>
-      <pubDate>Sun, 06 Dec 2026 14:24:30 +0000</pubDate>
+      <pubDate>Sun, 06 Dec 2026 14:24:00 +0000</pubDate>
       <guid isPermaLink="false">jc-daily-news-2026-12-06-0624</guid>
       <enclosure url="https://jianchen-007.github.io/JC-Daily-News-feed/episodes/2026-12-06-0624.mp3" length="3678307" type="audio/mpeg"/>
       <itunes:duration>10:12</itunes:duration>
@@ -189,15 +198,6 @@
       <guid isPermaLink="false">jc-daily-news-2026-11-16-0627</guid>
       <enclosure url="https://jianchen-007.github.io/JC-Daily-News-feed/episodes/2026-11-16-0627.mp3" length="4183941" type="audio/mpeg"/>
       <itunes:duration>11:36</itunes:duration>
-      <itunes:explicit>false</itunes:explicit>
-    </item>
-    <item>
-      <title>JC Daily News — 2026-11-15 06:22 PST</title>
-      <description>Daily briefing for 2026-11-15. Chapters: • World News • United States • California &amp;amp; Bay Area • Financial • Sports • Tech &amp;amp; Science</description>
-      <pubDate>Sun, 15 Nov 2026 14:22:00 +0000</pubDate>
-      <guid isPermaLink="false">jc-daily-news-2026-11-15-0622</guid>
-      <enclosure url="https://jianchen-007.github.io/JC-Daily-News-feed/episodes/2026-11-15-0622.mp3" length="3418536" type="audio/mpeg"/>
-      <itunes:duration>09:28</itunes:duration>
       <itunes:explicit>false</itunes:explicit>
     </item>
   </channel>
